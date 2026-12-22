@@ -4,7 +4,7 @@
 
 **AI-assisted, certificate-specific readiness guidance for small Sri Lankan food manufacturers.**
 
-[Live application](https://certifylk.duckdns.org) · [Implementation status](docs/IMPLEMENTATION_PROGRESS.md) · [Architecture](docs/ARCHITECTURE.md) · [AI contract](docs/AI_BEHAVIOR.md) · [API contract](docs/API_CONTRACT.md)
+[Implementation status](docs/IMPLEMENTATION_PROGRESS.md) · [Architecture](docs/ARCHITECTURE.md) · [AI contract](docs/AI_BEHAVIOR.md) · [API contract](docs/API_CONTRACT.md)
 
 CertifyLK helps a manufacturer answer three practical questions:
 
